@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(brew --version)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Applications/**)",
+      "Bash(command -v nvm)",
+      "Read(//Users/jurgisplikaitis/**)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 test_gemini.py)"
+    ]
+  }
+}
